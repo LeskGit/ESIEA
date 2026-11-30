@@ -11,10 +11,24 @@
             "id": "8eeb0c14e6c9668e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "ESIEA/Cours/Probabilités et Statistiques/Cours/Variable-Continue.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Variable-Continue"
+            }
+          },
+          {
+            "id": "4913c2539cb5df3b",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "ESIEA/Cours/Probabilités et Statistiques/Cours/Chp5-Lois-Continues.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Chp5-Lois-Continues"
             }
           }
         ]
@@ -215,21 +229,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "a07e648e2a483803",
+  "active": "8eeb0c14e6c9668e",
   "lastOpenFiles": [
+    "ESIEA/Cours/Probabilités et Statistiques/Cours/Fiche méthode — Traduire un énoncé de probas.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/TP/exos variables aleatoires continues.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Cours/Variable-Continue.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Cours/Chp5-Lois-Continues.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/TP/exos dén-prob TD 1 2026.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/TP/Probabilte discrete exos.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/TP/TD6-Lois.Continues.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/Cours/cours sur les variables et lois discrètes (1).pdf",
     "ESIEA/Cours/Probabilités et Statistiques/Cours/cours déno-prob.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
     "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.38.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD6-Lois.Continues.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/TP/TD4_Correction_JKM.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/TP/TD4- Lois-Discrètes-26-27.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD1et2-V.A-25-26.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/Probabilte discrete exos.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Memo_denombrement.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Fiche méthode — Traduire un énoncé de probas.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/Cours/Cours evenement et proba.md",
     "ESIEA/Cours/Probabilités et Statistiques/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
     "ESIEA/Cours/Probabilités et Statistiques/WhatsApp Image 2026-09-12 at 12.20.38.jpeg",
