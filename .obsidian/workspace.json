@@ -1,36 +1,24 @@
 {
   "main": {
-    "id": "5324373015726ba8",
+    "id": "8287b9d4140796f7",
     "type": "split",
     "children": [
       {
-<<<<<<< Updated upstream
-        "id": "b160ee40afc35f9b",
+        "id": "05d670a689e9c3c9",
         "type": "tabs",
         "children": [
           {
-            "id": "946f18ea64dc8526",
+            "id": "64d5894271f23cd1",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "ESIEA/Cours/English/Emailing-20261105/Email style (students).pdf"
+                "file": "ESIEA/Cours/English/japanese life/Note Japan.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Email style (students)"
-=======
-        "id": "cf3cbab390f09345",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "8eeb0c14e6c9668e",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
               "icon": "lucide-file",
-              "title": "New tab"
->>>>>>> Stashed changes
+              "title": "Note Japan"
             }
           }
         ]
@@ -39,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "6590e8738419f925",
+    "id": "1de6cb05ff4d0f3e",
     "type": "split",
     "children": [
       {
-        "id": "ab80f3a9eadc25c5",
+        "id": "78c3e71da51af53a",
         "type": "tabs",
         "children": [
           {
-            "id": "a07e648e2a483803",
+            "id": "1bc2eb187fc63e89",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -62,7 +50,7 @@
             }
           },
           {
-            "id": "eb23c6a0c2a9bc34",
+            "id": "41789437d93acc96",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -79,7 +67,7 @@
             }
           },
           {
-            "id": "2703f6c5f71a2060",
+            "id": "5958b23bf82a53ca",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -95,23 +83,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 300
   },
   "right": {
-    "id": "a9f93e0b692ab691",
+    "id": "7a96b8d86ae91167",
     "type": "split",
     "children": [
       {
-        "id": "2a7792eb6f849c7e",
+        "id": "fe80b43ac92f23ea",
         "type": "tabs",
         "children": [
           {
-            "id": "1428dbe59ce33be9",
+            "id": "8f05d5288c4d13e9",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ESIEA/PASS Java/Methode - Classe/Code links.md",
+                "file": "ESIEA/Cours/English/japanese life/Note Japan.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -125,12 +113,12 @@
             }
           },
           {
-            "id": "ed0a18947a19fc15",
+            "id": "e9fa26a195890654",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ESIEA/PASS Java/Methode - Classe/Code links.md",
+                "file": "ESIEA/Cours/English/japanese life/Note Japan.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -139,7 +127,7 @@
             }
           },
           {
-            "id": "3753ceb9eb872422",
+            "id": "5fd61ce317e01bd9",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -154,7 +142,7 @@
             }
           },
           {
-            "id": "2bd64c1a9c5d0bc5",
+            "id": "40426dd0e684974c",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -168,12 +156,12 @@
             }
           },
           {
-            "id": "d4ea4e68bf0f479a",
+            "id": "1724af13eda9c9b5",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "ESIEA/PASS Java/Methode - Classe/Code links.md",
+                "file": "ESIEA/Cours/English/japanese life/Note Japan.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,39 +169,8 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "d7afa3f121f1ce11",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
-            }
-          },
-          {
-            "id": "ef4a345abb9c815f",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
-            }
-          },
-          {
-            "id": "d7f8884b6d716b31",
-            "type": "leaf",
-            "state": {
-              "type": "review-queue-list-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "review-queue-list-view"
-            }
           }
-        ],
-        "currentTab": 7
+        ]
       }
     ],
     "direction": "horizontal",
@@ -222,95 +179,22 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "templates:Insert template": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false
     }
   },
-<<<<<<< Updated upstream
-  "active": "946f18ea64dc8526",
+  "active": "64d5894271f23cd1",
   "lastOpenFiles": [
-    "IMG_2878.jpeg",
-    "IMG_2875.jpeg",
-    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/Rapport de Stage 4A - Barhoumi Mohamed Amine (2).pdf",
-    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/BeeSafe_Soutenance (1).pdf",
-    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/BeeSafe-Gateway.svg",
-    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/BeeSafe_chaine_technique.png",
-    "ESIEA/Cours/Réseau/TP/TP 3 - Routage Linux  NAT.pdf",
-    "ESIEA/Cours/Architecture Système MI/TP/TP0_PriseEnMain_STM32CubeIDE.pdf",
-    "ESIEA/Cours/Réseau/Chapitre 3 – La couche Réseau - Routage - FLSM - VLSM.pdf",
-    "ESIEA/Cours/Réseau/Chapitre 4 – Communication Réseau Local  Réseau Distant - DNS - ARP - ICMP - DHCP.pdf",
-    "ESIEA/Cours/Architecture Système MI/TP/TP2_Assembleur-Tableaux-GPIO.pdf",
-    "ESIEA/Cours/Architecture Système MI/TP/TP1_Assembleur-deboggage-fonctions.pdf",
-    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Debug/TP1_Archi_MI.elf",
-    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Debug/Core/Src/main.o",
-    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Drivers/CMSIS/Device/ST/STM32L0xx/License.md",
-    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Drivers/STM32L0xx_HAL_Driver/License.md",
-    "ESIEA/Projets/Projet Impact RSE/Claude outputs/BeeSafe_chaine_technique.png",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.38.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Cours evenement et proba.md",
-    "ESIEA/Cours/Probabilités et Statistiques/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/WhatsApp Image 2026-09-12 at 12.20.38.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours evenement et proba.md",
-    "ESIEA/Cours/Réseau/TP/TP2 - Exercices.md",
-    "ESIEA/Cours/Traitement Numérique du Signal/TP/TP1 - TNS.md",
-    "IMG_2880.jpeg",
-=======
-  "active": "a07e648e2a483803",
-  "lastOpenFiles": [
-    "ESIEA/Cours/Probabilités et Statistiques/TP/exos variables aleatoires continues.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/exos dén-prob TD 1 2026.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.38.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD6-Lois.Continues.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD4_Correction_JKM.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD4- Lois-Discrètes-26-27.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD1et2-V.A-25-26.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/Probabilte discrete exos.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/Exercice dapplication.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Cours-Variables aléatoires réelles à densité.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Memo_denombrement.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Fiche méthode — Traduire un énoncé de probas.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Cours evenement et proba.md",
-    "ESIEA/Cours/Réseau/TP/TP2 - Exercices.md",
-    "ESIEA/Cours/Traitement Numérique du Signal/TP/TP1 - TNS.md",
-    "IMG_2880.jpeg",
-    "IMG_2875.jpeg",
-    "IMG_2878.jpeg",
-    "2052.jpg",
-    "Pasted image 20261124152013.png",
-    "Pasted image 20261124151714.png",
-    "Pasted image 20261124142721.png",
->>>>>>> Stashed changes
-    "ESIEA/Cours/PASS Electronique/Cours - Arduino.md",
-    "ESIEA/Cours/PASS Electronique/Pass Electronique - Cours.md",
-    "ESIEA/Cours/English/English Lessons.md",
-    "ESIEA/Cours/Pass Maths/Fiche_Rappels_Maths.md",
-    "ESIEA/Cours/Pass Maths/Synthese_PASSMATHS3AFISA.md",
-    "ESIEA/Cours/POO/TD2/TD2/README.md",
-    "ESIEA/Cours/BD/TD-TP/TP1_modelisation.md",
-    "Excalidraw/Drawing 2026-10-06 09.09.36.excalidraw.md",
-    "ESIEA/Cours/PASS Electronique/Decibel/Notes-Electronique-Decibels.md",
-    "ESIEA/Projets/Projet Impact RSE/Organisation Projet/Méthodes Agiles/Méthodes Agiles.md",
-    "ESIEA/International mobility.md",
-    "ESIEA/Cours/OS/Cours - Système d'exploitation Séance 1-2.md",
-    "ESIEA/Cours/Architecture Système MI/Architecture Système MI.md",
-    "ESIEA/Cours/Architecture Système MI/Symbole.md",
-    "ESIEA/Cours/APIC/APIC - Action de promotion inf.md",
-    "Planning hebdomadaire.md",
-    "Planning perso.md",
-    "ESIEA/Cours/PASS Java/Variable - opérateur/Main/README.md",
-    "ESIEA/Cours/PASS Java/Variable - opérateur/Pass_Java_1.md",
-<<<<<<< Updated upstream
-=======
-    "ESIEA/Cours/PASS Java/Tableau - Chaine/Main/README.md",
-    "ESIEA/Cours/PASS Java/Recursivite - structures avancees/Main/README.md",
->>>>>>> Stashed changes
-    "Untitled.canvas"
+    "ESIEA/Cours/English/japanese life/Note Japan.md",
+    "ESIEA/Cours/English/japanese life",
+    "ESIEA/Cours/English/~$ FISA L6 Worksheet (25-26).docx",
+    "ESIEA/Cours/English/~$MENU.docx",
+    "ESIEA/Cours/English/3a FISA L6 Worksheet (25-26).docx",
+    "ESIEA/Cours/English/MENU.docx"
   ]
 }
