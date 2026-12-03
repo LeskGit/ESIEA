@@ -1,0 +1,98 @@
+
+
+Select titre FROM Film order by titre asc;
+
+Select Nom, Annee_naissance FROM Artiste where Annee_naissance < 1950
+
+Select Nom_cinema FROM Cinema where arrondissement = 12
+
+Select Nom, Prenom FROM Artiste where Nom LIKE "H%"
+
+Select Nom, Prenom FROM Artiste where Annee_naissance IS NULL;
+
+Select count(*) FROM Film f
+    JOIN Role r on r.ID_Film = f.ID_Film
+    JOIN Artiste a on a.Nom = r.Nom_acteur
+WHERE a.Nom = "Willis" and a.Prenom = "Bruce" and r.Nom_Role = "McLane"
+
+Select Nom, Prenom from Artiste a 
+    JOIN Role r ON r.Nom_Acteur = a.Nom
+WHERE r.Nom_Role = "Tarzan";
+
+Select Nom_acteur FROM Role r JOIN Film f ON f.ID_Film = r.ID_Film WHERE f.titre = "Vertigo"; 
+
+Select f.Titre, s.Heure_debut, s.Heure_fin FROM Film f
+    JOIN Seance s ON s.ID_Film = f.ID_Film
+    WHERE s.Nom_cinema = "Rex"
+    
+    Select f.Titre, r.Nom_Role FROM Film f
+    JOIN Role r ON r.ID_Film = f.ID_Film
+    JOIN Artiste a ON a.Nom = r.Nom_acteur
+WHERE a.Nom = "Allen" and a.Prenom = "Woody"
+
+Select r.Nom_acteur, f.Titre, r.Nom_Role FROM Role r
+    JOIN Film f ON f.ID_Film = r.ID_Film
+WHERE f.Nom_Realisateur = r.Nom_acteur
+
+Select c.Nom_cinema, c.Adresse, s.Heure_debut, s.Heure_fin FROM Cinema c
+    JOIN Seance s ON s.Nom_cinema = c.Nom_cinema
+    JOIN Film f ON f.ID_Film = s.ID_Film
+WHERE f.Titre = "Shining"
+
+Select c.Nom_cinema, c.Adresse, s.Heure_debut, s.Heure_fin FROM Cinema c
+    JOIN Seance s ON s.Nom_cinema = c.Nom_cinema
+    JOIN Role r ON r.ID_Film = s.ID_Film
+where r.Nom_acteur = "Eastwood"
+
+Select c.Nom_cinema, sa.No_salle, se.Heure_debut, se.Heure_fin, f.Titre FROM Film f
+    JOIN Seance se ON se.ID_Film = f.ID_Film 
+    JOIN Cinema c ON c.Nom_cinema = se.Nom_cinema
+    JOIN Salle sa ON sa.Nom_cinema = c.Nom_cinema and sa.No_salle = se.No_salle
+WHERE c.Arrondissement = 2 and sa.Climatise = "O"
+
+Select DISTINCT c.Nom_cinema, c.Adresse, c.Arrondissement, sa.Capacite FROM Cinema c
+    JOIN Seance se ON se.Nom_cinema = c.Nom_cinema
+    JOIN Salle sa ON sa.No_salle = se.No_salle and sa.Nom_cinema = c.Nom_cinema
+    JOIN Role r ON r.ID_Film = se.ID_Film
+WHERE r.Nom_Acteur = "Willis" and sa.Capacite >= 150
+
+
+Select c.Nom_cinema, c.Adresse FROM Cinema c
+WHERE NOT EXISTS (Select 1 FROM Salle sa where sa.Nom_cinema = c.Nom_cinema and sa.Capacite <= 100)
+
+SELECT DISTINCT r.Nom_acteur
+FROM Role r
+WHERE NOT EXISTS (
+    SELECT 1 FROM Film f
+    WHERE f.Nom_Realisateur = r.Nom_acteur
+);
+
+SELECT c.Nom_cinema, c.Adresse
+FROM Cinema c
+WHERE c.Nom_cinema NOT IN (
+    SELECT s.Nom_cinema
+    FROM Seance s
+    JOIN Film f ON f.ID_Film = s.ID_Film
+    WHERE f.Nom_Realisateur = 'Tarantino'
+);
+
+SELECT sum(Capacite) FROM Salle
+where Nom_cinema = "Rex";
+
+SELECT MIN(Annee), MAX(Annee) FROM Film
+
+SELECT Nom_cinema, sum(Capacite) FROM Salle GROUP BY Nom_Cinema 
+
+SELECT Nom_cinema, count(*) FROM Salle 
+WHERE Climatise = "O" 
+GROUP BY Nom_cinema HAVING count(*) > 1
+
+SELECT a.Nom, a.Prenom, count(*) FROM Artiste a 
+    JOIN Role r ON r.Nom_acteur = a.Nom
+    JOIN Film f ON f.ID_Film = r.ID_Film
+Group by a.Nom, a.Prenom HAVING count(*) >= 3
+
+SELECT DISTINCT c.Nom_cinema FROM Cinema c
+    JOIN Seance s ON s.Nom_cinema = c.Nom_cinema
+    JOIN Film f ON f.ID_Film = s.ID_Film
+where f.Nom_Realisateur = "Kubrick"
