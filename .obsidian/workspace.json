@@ -4,31 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "cf3cbab390f09345",
+        "id": "b160ee40afc35f9b",
         "type": "tabs",
         "children": [
           {
-            "id": "8eeb0c14e6c9668e",
+            "id": "946f18ea64dc8526",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "ESIEA/Cours/Probabilités et Statistiques/Cours/Variable-Continue.pdf"
+                "file": "ESIEA/Cours/English/Emailing-20261105/Email style (students).pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Variable-Continue"
-            }
-          },
-          {
-            "id": "4913c2539cb5df3b",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "ESIEA/Cours/Probabilités et Statistiques/Cours/Chp5-Lois-Continues.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Chp5-Lois-Continues"
+              "title": "Email style (students)"
             }
           }
         ]
@@ -229,21 +217,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "8eeb0c14e6c9668e",
+  "active": "946f18ea64dc8526",
   "lastOpenFiles": [
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Fiche méthode — Traduire un énoncé de probas.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/exos variables aleatoires continues.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Variable-Continue.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/Chp5-Lois-Continues.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/exos dén-prob TD 1 2026.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/Probabilte discrete exos.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD6-Lois.Continues.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/cours sur les variables et lois discrètes (1).pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/Cours/cours déno-prob.pdf",
+    "IMG_2878.jpeg",
+    "IMG_2875.jpeg",
+    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/Rapport de Stage 4A - Barhoumi Mohamed Amine (2).pdf",
+    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/BeeSafe_Soutenance (1).pdf",
+    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/BeeSafe-Gateway.svg",
+    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/BeeSafe_chaine_technique.png",
+    "ESIEA/Cours/Réseau/TP/TP 3 - Routage Linux  NAT.pdf",
+    "ESIEA/Cours/Architecture Système MI/TP/TP0_PriseEnMain_STM32CubeIDE.pdf",
+    "ESIEA/Cours/Réseau/Chapitre 3 – La couche Réseau - Routage - FLSM - VLSM.pdf",
+    "ESIEA/Cours/Réseau/Chapitre 4 – Communication Réseau Local  Réseau Distant - DNS - ARP - ICMP - DHCP.pdf",
+    "ESIEA/Cours/Architecture Système MI/TP/TP2_Assembleur-Tableaux-GPIO.pdf",
+    "ESIEA/Cours/Architecture Système MI/TP/TP1_Assembleur-deboggage-fonctions.pdf",
+    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Debug/TP1_Archi_MI.elf",
+    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Debug/Core/Src/main.o",
+    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Drivers/CMSIS/Device/ST/STM32L0xx/License.md",
+    "ESIEA/Cours/Architecture Système MI/TP/workspace_stm32/TP1_Archi_MI/Drivers/STM32L0xx_HAL_Driver/License.md",
+    "ESIEA/Projets/Projet Impact RSE/Claude outputs/BeeSafe_chaine_technique.png",
     "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
     "ESIEA/Cours/Probabilités et Statistiques/TP/WhatsApp Image 2026-09-12 at 12.20.38.jpeg",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD4_Correction_JKM.pdf",
-    "ESIEA/Cours/Probabilités et Statistiques/TP/TD4- Lois-Discrètes-26-27.pdf",
     "ESIEA/Cours/Probabilités et Statistiques/Cours/Cours evenement et proba.md",
     "ESIEA/Cours/Probabilités et Statistiques/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
     "ESIEA/Cours/Probabilités et Statistiques/WhatsApp Image 2026-09-12 at 12.20.38.jpeg",
@@ -251,11 +245,6 @@
     "ESIEA/Cours/Réseau/TP/TP2 - Exercices.md",
     "ESIEA/Cours/Traitement Numérique du Signal/TP/TP1 - TNS.md",
     "IMG_2880.jpeg",
-    "IMG_2875.jpeg",
-    "IMG_2878.jpeg",
-    "2052.jpg",
-    "Pasted image 20261124152013.png",
-    "Pasted image 20261124151714.png",
     "ESIEA/Cours/PASS Electronique/Cours - Arduino.md",
     "ESIEA/Cours/PASS Electronique/Pass Electronique - Cours.md",
     "ESIEA/Cours/English/English Lessons.md",
@@ -275,8 +264,6 @@
     "Planning perso.md",
     "ESIEA/Cours/PASS Java/Variable - opérateur/Main/README.md",
     "ESIEA/Cours/PASS Java/Variable - opérateur/Pass_Java_1.md",
-    "ESIEA/Cours/PASS Java/Tableau - Chaine/Main/README.md",
-    "ESIEA/Cours/PASS Java/Recursivite - structures avancees/Main/README.md",
     "Untitled.canvas"
   ]
 }

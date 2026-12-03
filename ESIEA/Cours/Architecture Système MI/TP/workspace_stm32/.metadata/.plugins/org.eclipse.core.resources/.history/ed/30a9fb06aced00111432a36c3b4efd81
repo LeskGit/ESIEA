@@ -1,0 +1,18 @@
+.global somme
+.syntax unified
+
+somme:
+push {lr}
+
+MOVS R1, #0        // somme = 0
+
+Boucle:
+CMP R0, #0         // n == 0 ?
+BEQ Fin            // oui : on a fini
+ADD R1, R0         // somme += n
+SUBS R0, #1        // n--
+B Boucle
+
+Fin:
+MOVS R0, R1        // résultat dans R0
+pop {pc}

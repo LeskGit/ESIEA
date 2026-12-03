@@ -1,0 +1,10 @@
+18:56:46 **** Incremental Build of configuration Debug for project TP1_Archi_MI ****
+make -j16 all 
+arm-none-eabi-size  TP1_Archi_MI.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5144	      4	   1572	   6720	   1a40	TP1_Archi_MI.elf
+Finished building: default.size.stdout
+ 
+
+18:56:46 Build Finished. 0 errors, 0 warnings. (took 326ms)
+
