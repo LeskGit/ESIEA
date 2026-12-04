@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "05d670a689e9c3c9",
+        "id": "a3504ec85b4ca858",
         "type": "tabs",
         "children": [
           {
-            "id": "64d5894271f23cd1",
+            "id": "967ade3d8845c6f0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "ESIEA/Cours/English/japanese life/Note Japan.md",
-                "mode": "source",
-                "source": false
+                "file": "ESIEA/Cours/Probabilités et Statistiques/Stats/Statistique descriptive univariée  pdf.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Note Japan"
+              "icon": "lucide-file-text",
+              "title": "Statistique descriptive univariée  pdf"
             }
           }
         ]
@@ -188,13 +186,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "64d5894271f23cd1",
+  "active": "967ade3d8845c6f0",
   "lastOpenFiles": [
-    "ESIEA/Cours/English/japanese life/Note Japan.md",
-    "ESIEA/Cours/English/japanese life",
-    "ESIEA/Cours/English/~$ FISA L6 Worksheet (25-26).docx",
-    "ESIEA/Cours/English/~$MENU.docx",
-    "ESIEA/Cours/English/3a FISA L6 Worksheet (25-26).docx",
-    "ESIEA/Cours/English/MENU.docx"
+    "ESIEA/Cours/Probabilités et Statistiques/Proba/TP/Exercice dapplication.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Stats/Statistique descriptive univariée  pdf.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Stats",
+    "ESIEA/Cours/Probabilités et Statistiques/Proba",
+    "ESIEA/Cours/Probabilités et Statistiques/Proba/TP/exos dén-prob TD 1 2026.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Proba/TP/TD6-Lois.Continues.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Proba/TP/WhatsApp Image 2026-09-12 at 12.20.40.jpeg",
+    "ESIEA/Cours/Probabilités et Statistiques/Proba/TP/TD1et2-V.A-25-26.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Proba/TP/Probabilte discrete exos.pdf",
+    "ESIEA/Cours/Probabilités et Statistiques/Proba/TP/TD4_Correction_JKM.pdf",
+    "ESIEA/Cours/PASS Electronique/mise a niveau electronique diagramme de bode +chapitre 5.pdf",
+    "ESIEA/Cours/PASS Electronique/Pass Electronique - Cours.md",
+    "ESIEA/Cours/Traitement Numérique du Signal/cours1-2026-2027-FISA.pdf",
+    "ESIEA/Cours/Traitement Numérique du Signal/Cours - TraitementSignal - Seance1-2.md",
+    "ESIEA/Projets/Projet Impact RSE/Unbeelivable/BeeSafe/BeeSafe_chaine_technique.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/s12-12.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/s11-11.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/s9-09.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/s5-05.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/r40-40.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/r39-39.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/r30-30.png",
+    "ESIEA/Projets/Projet Impact RSE/_tmp_pages/r29-29.png",
+    "ESIEA/Cours/English/japanese life/Note Japan.md"
   ]
 }
